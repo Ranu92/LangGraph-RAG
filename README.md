@@ -1,6 +1,8 @@
-# 🧠 LangGraph RAG Assistant
+# 🧠 Cortex
 
-A small but complete **agentic RAG** application. An LLM sits inside a [LangGraph](https://langchain-ai.github.io/langgraph/) loop and decides, turn by turn, whether to answer directly, search a local knowledge base, or run a calculation — then keeps looping until it has a final answer. A Streamlit front-end shows every tool call live, so you can actually *see* the agent reason.
+> An agentic assistant that thinks over your own documents — retrieve, reason, and calculate.
+
+**Cortex** is a small but complete **agentic RAG** application. An LLM sits inside a [LangGraph](https://langchain-ai.github.io/langgraph/) loop and decides, turn by turn, whether to answer directly, search a local knowledge base, or run a calculation — then keeps looping until it has a final answer. A Streamlit front-end shows every tool call live, so you can actually *see* the agent reason.
 
 Built as a hands-on study of how tool-calling agents and retrieval fit together in one graph.
 
@@ -77,8 +79,8 @@ Built as a hands-on study of how tool-calling agents and retrieval fit together 
 ### 1 · Install
 
 ```bash
-git clone <your-repo-url>
-cd LangGraph-RAG
+git clone https://github.com/Ranu92/Cortex.git
+cd Cortex
 uv sync
 ```
 
